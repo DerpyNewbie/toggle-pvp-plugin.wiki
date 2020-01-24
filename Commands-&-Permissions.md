@@ -1,8 +1,9 @@
 ## Commands
 
-Commands | Usage | Description | Permission |
--------- | ----- | ----------- | ---------- |
-`/togglepvp` | `/<command>` or `/<command> [on/off]` or `/<command> <player> [on/off]` | Toggles pvp | `togglepvp.toggle`
+Commands | Description | Permission |
+-------- | ----------- | ---------- |
+`/togglepvp [on/off]` | Toggles PvP State | `togglepvp.toggle`
+`/togglepvp <player> [on/off]` | Toggles others PvP State | `togglepvp.toggle.other`
 
 ## Permissions
 
